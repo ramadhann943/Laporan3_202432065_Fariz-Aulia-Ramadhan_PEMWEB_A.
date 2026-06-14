@@ -1,0 +1,84 @@
+/* Fariz Aulia Ramadhan - 202432065 */
+.hero-card{
+    background:#1f4585;
+    color:white;
+
+    border-radius:15px;
+
+    padding:35px;
+
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+.avatar img{
+    width:120px;
+    height:120px;
+
+    border-radius:50%;
+    border:4px solid #18d1c6;
+
+    object-fit:cover;
+}
+
+.hero-content h1{
+    margin-bottom:10px;
+}
+
+.hero-content h3{
+    color:#34d7ca;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    line-height:1.8;
+    color:#d7e5ff;
+}
+
+.card h4{
+    color:#9ea5b7;
+    margin-bottom:20px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.tag{
+    padding:8px 16px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.html{
+    background:#d4fff0;
+}
+
+.js{
+    background:#d8ddff;
+}
+
+.office{
+    background:#ffe66c;
+}
+
+.canva{
+    background:#ececec;
+}
+
+.other{
+    background:#e2e6ef;
+}
+
+.harapan{
+    line-height:2;
+    padding-left:20px;
+}
+
+.harapan li{
+    margin-bottom:15px;
+}

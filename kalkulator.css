@@ -1,0 +1,100 @@
+/* Fariz Aulia Ramadhan - 202432065 */
+.welcome-box{
+    background:#d6fff2;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.calculator-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.header{
+    background:#02163f;
+    color:white;
+    padding:25px;
+}
+
+.bobot{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+.bobot div{
+    padding:15px;
+    border-right:1px solid #ddd;
+}
+
+.bobot h3{
+    color:#16b9a9;
+}
+
+.form-area{
+    padding:25px;
+}
+
+.form-area label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+.form-area input{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:8px;
+
+    transition:.3s;
+}
+
+.form-area input:focus{
+    outline:none;
+    border-color:#14958e;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    border:none;
+    padding:14px;
+
+    background:#14958e;
+    color:white;
+
+    border-radius:8px;
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.02);
+}
+
+.error-box{
+    display:none;
+    margin-top:15px;
+    padding:15px;
+    border-radius:8px;
+    background:#ffd7d7;
+    color:red;
+}
+
+.hasil-box{
+    display:none;
+    margin-top:15px;
+    padding:15px;
+    border-radius:8px;
+}
+
+.grade-A{background:#c8ffd4;}
+.grade-B{background:#dbffe0;}
+.grade-C{background:#fff4c7;}
+.grade-D{background:#ffe3bf;}
+.grade-E{background:#ffd5d5;}

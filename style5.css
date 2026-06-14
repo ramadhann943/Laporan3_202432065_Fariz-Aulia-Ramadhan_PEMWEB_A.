@@ -1,0 +1,82 @@
+/* Fariz Aulia Ramadhan - 202432065 */
+:root{
+    --primary:#14958e;
+    --dark:#11295f;
+    --bg:#eef1f5;
+    --white:#ffffff;
+    --text:#4d5565;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    background:var(--bg);
+}
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    height:70px;
+
+    background:var(--primary);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 80px;
+}
+
+.logo{
+    color:white;
+    font-weight:700;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#d6ffff;
+    font-weight:600;
+}
+
+nav a.active{
+    color:#001d4a;
+}
+
+.container{
+    width:900px;
+    margin:30px auto;
+}
+
+.card{
+    background:white;
+    border-radius:14px;
+    padding:25px;
+    margin-top:20px;
+}
+
+@media(max-width:500px){
+
+    .container{
+        width:95%;
+    }
+
+    nav{
+        padding:15px;
+        flex-direction:column;
+        height:auto;
+        gap:10px;
+    }
+}
